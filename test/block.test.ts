@@ -26,6 +26,8 @@ test("the link opens the same document in the app: a share envelope, raw DEFLATE
   assert.deepEqual(envelope, { v: 1, kind: "graph", doc: JSON.parse(graph) });
   const map = JSON.stringify({ groophMap: 0, id: "studio", name: "Studio", version: 1, sessions: [], handoffs: [] });
   assert.equal(JSON.parse(inflateRawSync(Buffer.from((await shareLink(map))!.split("d=")[1]!, "base64url")).toString("utf8")).kind, "map");
+  const net = JSON.stringify({ groophNet: 0, id: "tiny", name: "Tiny", version: 1, blocks: [], links: [] });
+  assert.equal(JSON.parse(inflateRawSync(Buffer.from((await shareLink(net))!.split("d=")[1]!, "base64url")).toString("utf8")).kind, "net");
   for (const text of ["{ not json", "[]", '{"name": "x"}', "null"]) assert.equal(await shareLink(text), undefined, text);
 });
 

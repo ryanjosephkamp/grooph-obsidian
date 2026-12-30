@@ -1,6 +1,6 @@
 # grooph
 
-Draw workflow diagrams in your notes. A `grooph` code block that holds a grooph document, a graph or an operation map, is drawn as its picture: the same drawing the grooph app and its command line make.
+Draw workflow diagrams in your notes. A `grooph` code block that holds a grooph document (a graph, an operation map, or a machine-learning net) is drawn as its picture: the same drawing the grooph app and its command line make.
 
 ````markdown
 ```grooph
@@ -60,15 +60,15 @@ view: stairs
 ```
 ````
 
-- `view`: a 3D still, `stairs`, `panes`, `spiral`, `rings`, or `columns`; for an operation map, `stairs` or `sequence`.
+- `view`: a 3D still, `stairs`, `panes`, `spiral`, `rings`, or `columns`; for an operation map, `stairs` or `sequence`. A net has no views.
 - `layout`: `phone` or `wide`. Without it, a pane narrower than 640 pixels gets the phone layout, and one 680 pixels or wider the wide layout; between the two, a drawing keeps the layout it has.
 - `theme`: one of grooph's picture themes, `blueprint`, `ink`, `phosphor`, `transit`, or `chalk`. It follows Obsidian's light and dark; add `-light` or `-dark` (`ink-dark`) to hold it to one. Without a theme, the drawing takes its colors from your Obsidian theme, in light and in dark.
 
-A block that cannot be drawn says why, in place of the drawing: text that is not JSON, a document grooph does not read, an option it does not know, or a diagram over grooph's size limits (500 nodes and 2,000 edges for a graph; 200 sessions and 1,000 handoffs for a map).
+A block that cannot be drawn says why, in place of the drawing: text that is not JSON, a document grooph does not read, an option it does not know, or a diagram over grooph's size limits (500 nodes and 2,000 edges for a graph; 200 sessions and 1,000 handoffs for a map; 1,000 blocks and 4,000 links for a net).
 
 ## Making a document
 
-Draw one in the grooph app at https://ryanjosephkamp.github.io/grooph/ and copy it, write one with the `grooph` command line, or ask an agent. The documents are described at https://ryanjosephkamp.github.io/grooph/docs/graph-ir/.
+Draw one in the grooph app at https://ryanjosephkamp.github.io/grooph/ and copy it, write one with the `grooph` command line, or ask an agent. The documents are described at https://ryanjosephkamp.github.io/grooph/docs/graph-ir/, and nets at https://ryanjosephkamp.github.io/grooph/docs/nets/, with eight to start from, such as the Transformer.
 
 ## Privacy
 

@@ -1,6 +1,6 @@
 /**
  * What a ```grooph block says: optional lines of options (`view: stairs`, `layout: phone`, `theme: ink`), then a
- * graph's or an operation map's JSON. And the link that opens the same document in the grooph app.
+ * graph's, an operation map's, or a net's JSON. And the link that opens the same document in the grooph app.
  */
 
 export type BlockOptions = { view?: string; layout?: "wide" | "phone"; theme?: string };
@@ -58,7 +58,7 @@ export async function shareLink(json: string): Promise<string | undefined> {
     return undefined;
   }
   if (doc === null || typeof doc !== "object" || Array.isArray(doc)) return undefined;
-  const kind = "groophMap" in doc ? "map" : "grooph" in doc ? "graph" : undefined;
+  const kind = "groophNet" in doc ? "net" : "groophMap" in doc ? "map" : "grooph" in doc ? "graph" : undefined;
   if (kind === undefined) return undefined;
   const { notes: _notes, ...rest } = doc as Record<string, unknown>;
   const envelope = new Blob([JSON.stringify({ v: 1, kind, doc: kind === "graph" ? rest : doc })]);
