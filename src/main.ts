@@ -1,5 +1,6 @@
 import { MarkdownRenderChild, Plugin, type App, type MarkdownPostProcessorContext } from "obsidian";
 import { PHONE_BELOW, WIDE_FROM, render } from "grooph/browser";
+import "grooph/browser/net";
 
 import { readBlock, shareLink, themeFor, type BlockOptions } from "./block.ts";
 

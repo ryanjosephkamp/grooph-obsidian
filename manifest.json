@@ -1,9 +1,9 @@
 {
   "id": "grooph",
   "name": "grooph",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "minAppVersion": "1.0.0",
-  "description": "Draw workflow diagrams from grooph code blocks: graphs and operation maps, flat or as 3D stills, in your theme.",
+  "description": "Draw workflow diagrams from grooph code blocks: graphs, operation maps, and machine-learning nets, in your theme.",
   "author": "Ryan Joseph Kamp",
   "authorUrl": "https://github.com/ryanjosephkamp",
   "isDesktopOnly": false
